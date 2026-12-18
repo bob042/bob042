@@ -10,14 +10,13 @@ I enjoy exploring low-level programming, Windows internals, reverse engineering,
 ## 🛠️ Tech Stack
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=cpp,cmake,visualstudio,git,github,windows" />
+  <img src="https://skillicons.dev/icons?i=cpp,visualstudio,git,github,windows" />
 </p>
 
 ### Languages & Tools
 
 - **C++** — Modern C++, templates, memory management, low-level programming.
 - **Windows API** — Process management, memory operations, and system internals.
-- **CMake** — Build systems and project configuration.
 - **Visual Studio** — Development and debugging.
 - **Git & GitHub** — Version control and open-source projects.
 
@@ -52,14 +51,6 @@ I enjoy exploring low-level programming, Windows internals, reverse engineering,
   <img src="https://github-readme-stats.vercel.app/api?username=bob04&show_icons=true&theme=tokyonight&hide_border=true" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=bob04&layout=compact&theme=tokyonight&hide_border=true" />
 </p>
-
----
-
-## 💡 Philosophy
-
-> "Understand how things work. Don't just use them."
-
-I'm always learning, experimenting, and building.
 
 ---
 
