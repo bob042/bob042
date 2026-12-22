@@ -1,59 +1,34 @@
-# Hi there 👋 I'm bob04
-
-### C++ Developer | Windows Internals | Reverse Engineering
-
-I'm a developer passionate about understanding how software works under the hood.  
-I enjoy exploring low-level programming, Windows internals, reverse engineering, and building tools that solve real problems.
-
----
-
-## 🛠️ Tech Stack
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=cpp,visualstudio,git,github,windows" />
-</p>
-
-### Languages & Tools
-
-- **C++** — Modern C++, templates, memory management, low-level programming.
-- **Windows API** — Process management, memory operations, and system internals.
-- **Visual Studio** — Development and debugging.
-- **Git & GitHub** — Version control and open-source projects.
-
----
-
-## 🎯 Current Focus
-
-- 🔍 Reverse Engineering & Software Analysis
-- 🪟 Windows Internals & WinAPI
-- ⚙️ Low-Level C++ Development
-- 📦 PE (Portable Executable) Format Analysis
-- 🧠 Memory Management & Computer Architecture
-- 🛠️ Building useful developer tools
-
----
-
-## 🚀 Projects
-
-| Project | Description |
-|---|---|
-| PE Analyzer | Exploring and analyzing the Windows PE file format. |
-| Windows Tools | Low-level utilities built with C++ and WinAPI. |
-| Reverse Engineering | Research and experiments focused on understanding software internals. |
-
-*More projects coming soon.*
-
----
-
-## 📊 GitHub Stats
+<h1 align="center">Hi there 👋, I'm bob04</h1>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=bob04&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=bob04&layout=compact&theme=tokyonight&hide_border=true" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=5865F2&center=true&vCenter=true&width=600&lines=Low-Level+Developer;Reverse+Engineering+Enthusiast;C%2B%2B+%7C+C+%7C+Lua+%7C+ASM" />
+</p>
+
+---
+
+<h3 align="center">About Me</h3>
+
+<p align="center">
+  Developer passionate about low-level programming and reverse engineering.<br>
+  Owner of <strong>Sunset</strong>.
+</p>
+
+<h3 align="center">Languages & Tools</h3>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=cpp,c,lua,git,visualstudio" />
+</p>
+
+<h3 align="center">Connect With Me</h3>
+
+<p align="center">
+  <a href="https://discord.com/users/1236997038906937416">
+    <img src="https://img.shields.io/badge/Discord-Contact_Me-5865F2?style=for-the-badge&logo=discord&logoColor=white" />
+  </a>
 </p>
 
 ---
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=bob04&style=flat-square&color=blueviolet" />
+  <sub>Everything showcased here is intended for educational purposes only.</sub>
 </p>
